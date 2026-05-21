@@ -1,0 +1,29 @@
+# Core Frameworks
+streamlit
+groq
+python-dotenv
+llama-index
+llama-parse
+llama-index-llms-groq
+llama-index-embeddings-fastembed
+llama-index-vector-stores-qdrant
+langchain
+langchain-community
+langchain-text-splitters
+
+# Vector Store & Embeddings
+qdrant-client
+fastembed
+
+# File Parsing
+PyPDF2
+python-docx
+python-pptx
+
+# Data Science & Utilities
+tqdm
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn

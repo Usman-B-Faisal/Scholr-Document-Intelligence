@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.swp
+
+# Logs and runtime files
+*.log
+logs/
+
+# Generated storage / indexes
+storage/
+
+# Local data files
+data/
+
+# Streamlit
+.streamlit/
